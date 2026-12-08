@@ -57,7 +57,7 @@
 
 <p align="center">
   <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=e-shawakri&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+    <img src="./profile/streak.svg" alt="GitHub Streak"/>
   </a>
 </p>
 
